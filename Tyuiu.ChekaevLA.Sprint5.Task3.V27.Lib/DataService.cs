@@ -14,7 +14,7 @@ namespace Tyuiu.ChekaevLA.Sprint5.Task3.V27.Lib
                 writer.Write(BitConverter.GetBytes(y));
              
             }
-            return Convert.ToBase64String(File.ReadAllBytes(path));
+            return path;
         }
     }
 }

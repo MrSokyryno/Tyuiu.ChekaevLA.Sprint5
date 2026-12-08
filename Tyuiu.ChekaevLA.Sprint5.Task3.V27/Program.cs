@@ -29,7 +29,8 @@ namespace Tyuiu.ChekaevLA.Sprint5.Task3.V27
             Console.WriteLine("***************************************************************************");
 
             string y = dataService.SaveToFileTextData(3);
-            Console.WriteLine(y);
+            string t = Convert.ToBase64String(File.ReadAllBytes(y));
+            Console.WriteLine(t);
 
 
             Console.ReadKey();
